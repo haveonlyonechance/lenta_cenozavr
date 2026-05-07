@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 435769,
+    "name": "Сардельки ПАПА МОЖЕТ! Мясные, весовые",
+    "price_rub": 521.99,
+    "price_regular_rub": 783.23,
+    "url": "https://lenta.com/product/sardelki-myasnye-mgs-bo-ves-rossiya-435769/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 718363,
+    "name": "Сосиски PREMIUM CLUB Молочные из индейки, 440г",
+    "price_rub": 219.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/sosiski-molochnye-iz-indejjki-rossiya-440g-718363/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 430375,
+    "name": "Шпикачки ЗОЛОТО ДЭМКИ Пикник, категория Б, весовые",
+    "price_rub": 629.99,
+    "price_regular_rub": 997.91,
+    "url": "https://lenta.com/product/shpikachki-piknik-katb-ves-rossiya-430375/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 718362,
+    "name": "Сосиски PREMIUM CLUB Сливочные из индейки, 440г",
+    "price_rub": 209.99,
+    "price_regular_rub": 273.69,
+    "url": "https://lenta.com/product/sosiski-slivochnye-iz-indejjki-rossiya-440g-718362/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 901409,
+    "name": "Сосиски PROENERGY, 200г",
+    "price_rub": 289.99,
+    "price_regular_rub": 526.31,
+    "url": "https://lenta.com/product/sosiski-rossiya-200g-901409/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 697242,
+    "name": "Сосиски ЛЕНТА Выбор экспертов из филе куриной грудки, 400г",
+    "price_rub": 159.99,
+    "price_regular_rub": 263.19,
+    "url": "https://lenta.com/product/sosiski-vybor-ekspertov-iz-file-kurinojj-grudki-co-mgs-rossiya-400g-697242/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 903187,
+    "name": "Сосиски ПАПА МОЖЕТ Пицца, барбекю, 330г",
+    "price_rub": 249.99,
+    "price_regular_rub": 263.15,
+    "url": "https://lenta.com/product/sosiski-picca-barbekyu-mgs-rossiya-330g-903187/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 904182,
+    "name": "Сосиски ПАПА МОЖЕТ Мясные с говядиной, весовые",
+    "price_rub": 647.99,
+    "price_regular_rub": 682.1,
+    "url": "https://lenta.com/product/sosiski-myasnye-s-govyadinojj-mgs-ves-rossiya-904182/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 901195,
+    "name": "Сосиски DELIKAISER Молочные, 320г",
+    "price_rub": 229.99,
+    "price_regular_rub": 242.1,
+    "url": "https://lenta.com/product/sosiski-molochnye-rossiya-320g-901195/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 715350,
+    "name": "Сосиски ЧЕРКИЗОВО ПРЕМИУМ Молочные Экстра, 400г",
+    "price_rub": 159.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/sosiski-molochnye-ekstra-lotok-rossiya-400g-715350/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 504712,
+    "name": "Сосиски ЗОЛОТО ДЭМКИ с сыром, 275г",
+    "price_rub": 214.99,
+    "price_regular_rub": 268.49,
+    "url": "https://lenta.com/product/sosiski-s-syrom-vu-rossiya-275g-504712/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 738628,
+    "name": "Шпикачки МК ВЕЛИКОЛУКСКИЙ Телячьи, категория А, весовые",
+    "price_rub": 348,
+    "price_regular_rub": 635.79,
+    "url": "https://lenta.com/product/shpikachki-telyachi-kata-ves-rossiya-738628/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 593340,
+    "name": "Сардельки ОКРАИНА Свиные, категория Б, весовые",
+    "price_rub": 1379.99,
+    "price_regular_rub": 1452.71,
+    "url": "https://lenta.com/product/sardelki-svinye-katb-no-vu-ves-rossiya-593340/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 736130,
+    "name": "Сосиски РЕМИТ По-Венски, весовые",
+    "price_rub": 989.99,
+    "price_regular_rub": 1515.83,
+    "url": "https://lenta.com/product/sosiski-po-venski-no-mgs-ves-rossiya-736130/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 702449,
+    "name": "Сосиски ПАПА МОЖЕТ Сочные, 410г",
+    "price_rub": 139.99,
+    "price_regular_rub": 242.1,
+    "url": "https://lenta.com/product/sosiski-sochnye-po-mgs-rossiya-410g-702449/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 744724,
+    "name": "Сардельки ДРУЖЕ Говяжьи, весовые",
+    "price_rub": 659.99,
+    "price_regular_rub": 763.19,
+    "url": "https://lenta.com/product/sardelki-govyazhi-ves-rossiya-744724/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 897589,
+    "name": "Сосиски РУБЛЁВСКИЙ Сливочные, весовые",
+    "price_rub": 695.99,
+    "price_regular_rub": 1136.83,
+    "url": "https://lenta.com/product/sosiski-slivochnye-ves-rossiya-897589/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 716001,
+    "name": "Сосиски РЕМИТ Сливочные, весовые",
+    "price_rub": 937.49,
+    "price_regular_rub": 1499.99,
+    "url": "https://lenta.com/product/sosiski-slivochnye-cf-gms-ves-rossiya-716001/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 901199,
+    "name": "Колбаски ЛЕНТА LIFE c мясом кролика, для питания детей от 1,5 лет, 180г",
+    "price_rub": 269.99,
+    "price_regular_rub": 368.49,
+    "url": "https://lenta.com/product/kolbaski-c-myasom-krolika-dlya-pitaniya-detejj-ot-15l-rossiya-180g-901199/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 730488,
+    "name": "Сардельки БЕЛОРУССКАЯ ТРАДИЦИЯ Толстячок с сыром, высший сорт, весовые",
+    "price_rub": 772.49,
+    "price_regular_rub": 947.39,
+    "url": "https://lenta.com/product/sardelki-tolstyachok-s-syrom-vs-gaz-ves-belarus-730488/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 550287,
+    "name": "Сосиски ЧЕРКИЗОВО Молочные по-черкизовски, весовые",
+    "price_rub": 419.99,
+    "price_regular_rub": 899.99,
+    "url": "https://lenta.com/product/sosiski-po-cherkizovski-molochnye-mga-ves-rossiya-550287/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 897590,
+    "name": "Сосиски РУБЛЁВСКИЙ Венские, весовые",
+    "price_rub": 803.99,
+    "price_regular_rub": 1389.47,
+    "url": "https://lenta.com/product/sosiski-venskie-mgs-ves-rossiya-897590/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 603233,
+    "name": "Сосиски РУЗКОМ Мусульманские, 380г",
+    "price_rub": 129.99,
+    "price_regular_rub": 136.89,
+    "url": "https://lenta.com/product/sosiski-musulmanskie-vu-rossiya-380g-603233/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 296108,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ Сливочные, 450г",
+    "price_rub": 229.99,
+    "price_regular_rub": 463.19,
+    "url": "https://lenta.com/product/sosiski-slivochnye-gost-v-co-gaz-rossiya-450g-296108/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 296106,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ Молочные ГОСТ, 450г",
+    "price_rub": 229.99,
+    "price_regular_rub": 336.89,
+    "url": "https://lenta.com/product/sosiski-molochnye-gost-v-co-gaz-rossiya-450g-296106/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 772052,
+    "name": "Сосиски СТАРОДВОРЬЕ Молочные по-Стародворски, весовые",
+    "price_rub": 461.99,
+    "price_regular_rub": 694.79,
+    "url": "https://lenta.com/product/sosiski-molochnye-po-starodvorski-ves-rossiya-772052/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 598164,
+    "name": "Сосиски из индейки ИНДИЛАЙТ Молочные, 440г",
+    "price_rub": 239.99,
+    "price_regular_rub": 347.39,
+    "url": "https://lenta.com/product/sosiski-molochnye-iz-indejjki-matm-rossiya-440g-598164/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 303671,
+    "name": "Сосиски МК ВЕЛИКОЛУКСКИЙ Молочные ГОСТ, 330г",
+    "price_rub": 99.99,
+    "price_regular_rub": 189.49,
+    "url": "https://lenta.com/product/sosiski-molochnyegost-za-ohl-rossiya-330g-303671/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 649659,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ Баварские, 450г",
+    "price_rub": 259.99,
+    "price_regular_rub": 431.59,
+    "url": "https://lenta.com/product/sosiski-bavarskie-bo-gaz-rossiya-450g-649659/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 899654,
+    "name": "Сосиски ПАПА МОЖЕТ для детей с 3 лет, 330г",
+    "price_rub": 189.99,
+    "price_regular_rub": 347.36,
+    "url": "https://lenta.com/product/sosiski-dlya-detejj-s-3l-mgs-rossiya-330g-899654/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 645002,
+    "name": "Сосиски ДЮЖИЙ ДВОР Южные, 300г",
+    "price_rub": 47.99,
+    "price_regular_rub": 50.59,
+    "url": "https://lenta.com/product/sosiski-yuzhnye-vu-rossiya-300g-645002/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 603348,
+    "name": "Сардельки БАХРУШИНЪ Телячьи, категория В, весовые",
+    "price_rub": 272.5,
+    "price_regular_rub": 431.6,
+    "url": "https://lenta.com/product/sardelki-telyachi-katv-vu-ves-rossiya-603348/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 535795,
+    "name": "Сосиски ЧЕРКИЗОВО Молочные По-черкизовски, 450г",
+    "price_rub": 189.99,
+    "price_regular_rub": 278.99,
+    "url": "https://lenta.com/product/sosiski-molochnye-po-cherkizovski-rossiya-450g-535795/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 303672,
+    "name": "Сосиски МК ВЕЛИКОЛУКСКИЙ Детям, с 6 лет, 330г",
+    "price_rub": 139.99,
+    "price_regular_rub": 252.69,
+    "url": "https://lenta.com/product/sosiski-detyam-zatm-s-6l-rossiya-330g-303672/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 898516,
+    "name": "Сосиски ЛЕНТА LIFE из говядины и индейки с протеином, 285г",
+    "price_rub": 279.99,
+    "price_regular_rub": 368.49,
+    "url": "https://lenta.com/product/sosiski-iz-govyadiny-i-indejjki-s-proteinom-rossiya-285g-898516/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 898528,
+    "name": "Сосиски ЧЕРКИЗОВО ПРЕМИУМ Кремлевские, 500г",
+    "price_rub": 269.99,
+    "price_regular_rub": 421.05,
+    "url": "https://lenta.com/product/sosiski-kremlevskie-rossiya-500g-898528/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 383549,
+    "name": "Сосиски ВЯЗАНКА Сливушки, весовые",
+    "price_rub": 1105.99,
+    "price_regular_rub": 1164.23,
+    "url": "https://lenta.com/product/sosiski-slivushki-viskofan-mgs-ves-rossiya-383549/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 638595,
+    "name": "Сосиски ВЕЛКОМ с сыром, 450г",
+    "price_rub": 239.99,
+    "price_regular_rub": 305.29,
+    "url": "https://lenta.com/product/sosiski-s-syrom-mgs-rossiya-450g-638595/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 736132,
+    "name": "Сосиски РЕМИТ Телячьи, 480г",
+    "price_rub": 359.99,
+    "price_regular_rub": 510.59,
+    "url": "https://lenta.com/product/sosiski-telyachi-vu-rossiya-480g-736132/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 727000,
+    "name": "Сосиски ВЯЗАНКА Сливочные Сливушки, 330г",
+    "price_rub": 149.99,
+    "price_regular_rub": 210.59,
+    "url": "https://lenta.com/product/sosiski-slivochnye-slivushki-rossiya-330g-727000/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 491731,
+    "name": "Сосиски вареные ДЫМОВ Молочные ГОСТ, 464г",
+    "price_rub": 189.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/sosiski-molochnye-gost-var-za-rossiya-464g-491731/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 268299,
+    "name": "Сардельки говяжьи МК ВЕЛИКОЛУКСКИЙ ГОСТ черева, весовые",
+    "price_rub": 331.49,
+    "price_regular_rub": 441.99,
+    "url": "https://lenta.com/product/sardelki-govyazhi-gost-chereva-za-ves-rossiya-268299/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 714528,
+    "name": "Сосиски ЧЕРКИЗОВО ПРЕМИУМ Баварские с сыром, 300г",
+    "price_rub": 189.99,
+    "price_regular_rub": 311.1,
+    "url": "https://lenta.com/product/sosiski-bavarskie-s-syrom-rossiya-300g-714528/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 558555,
+    "name": "Сосиски МИРАТОРГ Баварские, 350г",
+    "price_rub": 199.99,
+    "price_regular_rub": 252.59,
+    "url": "https://lenta.com/product/sosiski-bavarskie-rossiya-350g-558555/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 289944,
+    "name": "Сосиски МД БОРОДИНА Молочные, 480г",
+    "price_rub": 269.99,
+    "price_regular_rub": 421.09,
+    "url": "https://lenta.com/product/sosiski-molochnye-vu-rossiya-480g-289944/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 727711,
+    "name": "Сардельки ОКРАИНА Проверенный рецепт, весовые",
+    "price_rub": 327.5,
+    "price_regular_rub": 489.5,
+    "url": "https://lenta.com/product/sardelki-proverennyjj-recept-no-ves-rossiya-727711/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 720523,
+    "name": "Сардельки ЗОЛОТО ДЭМКИ Свиные, 360г",
+    "price_rub": 289.99,
+    "price_regular_rub": 403.19,
+    "url": "https://lenta.com/product/sardelki-svinye-vu-rossiya-360g-720523/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 381232,
+    "name": "Сосиски ОКРАИНА с натуральным молоком, 420г",
+    "price_rub": 324.99,
+    "price_regular_rub": 342.19,
+    "url": "https://lenta.com/product/sosiski-s-naturalnym-molokom-amif-zashchatm-rossiya-420g-381232/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 543518,
+    "name": "Сардельки РЕМИТ Телячьи от Ремит, 460г",
+    "price_rub": 329.99,
+    "price_regular_rub": 473.69,
+    "url": "https://lenta.com/product/sardelki-telyachi-ot-remit-no-mgs-rossiya-460g-543518/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 289696,
+    "name": "Сосиски ЧЕРКИЗОВО Сливочные По-черкизовски, 650г",
+    "price_rub": 229.99,
+    "price_regular_rub": 342.19,
+    "url": "https://lenta.com/product/sosiski-slivochnye-po-cherkizovski-rossiya-650g-289696/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 741842,
+    "name": "Сосиски ИНДИЛАЙТ из индейки с сыром, 440г",
+    "price_rub": 259.99,
+    "price_regular_rub": 389.47,
+    "url": "https://lenta.com/product/sosiski-iz-indejjki-s-syrom-rossiya-440g-741842/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 729401,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ Молочные ГОСТ, 365г",
+    "price_rub": 244.99,
+    "price_regular_rub": 436.89,
+    "url": "https://lenta.com/product/sosiski-molochnye-gost-bo-rossiya-365g-729401/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 598196,
+    "name": "Сосиски из индейки ИНДИЛАЙТ Сливочные, 440г",
+    "price_rub": 229.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/sosiski-slivochnye-iz-indejjki-matm-rossiya-440g-598196/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 722976,
+    "name": "Сосиски ОКРАИНА Сливочные, 420г",
+    "price_rub": 314.99,
+    "price_regular_rub": 410.59,
+    "url": "https://lenta.com/product/sosiski-slivochnye-amo-vu-rossiya-420g-722976/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 719153,
+    "name": "Сосиски ЧЕРКИЗОВО ПРЕМИУМ Филейные с куриной грудкой, 270г",
+    "price_rub": 129.99,
+    "price_regular_rub": 215.78,
+    "url": "https://lenta.com/product/sosiski-filejjnye-s-kurinojj-grudkojj-rossiya-270g-719153/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 866209,
+    "name": "Сосиски ЛЕНТА Выбор Экспертов с сыром, 400г",
+    "price_rub": 169.99,
+    "price_regular_rub": 210.59,
+    "url": "https://lenta.com/product/sosiski-vybor-ekspertov-s-syrom-rossiya-400g-866209/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 715652,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Black Angus с мраморной говядиной, 450г",
+    "price_rub": 209.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/sosiski-black-angus-s-mramornojj-govyadinojj-rossiya-450g-715652/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 736359,
+    "name": "Сосиски ОКРАИНА с натуральными сливками, 420г",
+    "price_rub": 379.99,
+    "price_regular_rub": 505.29,
+    "url": "https://lenta.com/product/sosiski-s-naturalnymi-slivkami-mgs-rossiya-420g-736359/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 676006,
+    "name": "Сосиски ИНДИЛАЙТ Грандос, 440г",
+    "price_rub": 219.99,
+    "price_regular_rub": 336.89,
+    "url": "https://lenta.com/product/sosiski-grandos-po-gvu-rossiya-440g-676006/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 702489,
+    "name": "Сосиски ПАПА МОЖЕТ Сочный Гриль, 410г",
+    "price_rub": 149.99,
+    "price_regular_rub": 205.29,
+    "url": "https://lenta.com/product/sosiski-sochnyjj-gril-po-mgs-rossiya-410g-702489/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 441503,
+    "name": "Сосиски ОКРАИНА Кроха, категория Б, 420г",
+    "price_rub": 359.99,
+    "price_regular_rub": 526.39,
+    "url": "https://lenta.com/product/sosiski-kroha-katb-rossiya-420g-441503/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 583814,
+    "name": "Сосиски ДЫМОВ с сыром, 464г",
+    "price_rub": 249.99,
+    "price_regular_rub": 401.09,
+    "url": "https://lenta.com/product/sosiski-s-syrom-za-rossiya-464g-583814/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 606089,
+    "name": "Сосиски ДЫМ ДЫМЫЧ с молоком, 350г",
+    "price_rub": 109.99,
+    "price_regular_rub": 210.59,
+    "url": "https://lenta.com/product/sosiski-s-molokom-rossiya-350g-606089/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 603877,
+    "name": "Сосиски BONVIDA Венские, 650г",
+    "price_rub": 329.99,
+    "price_regular_rub": 431.59,
+    "url": "https://lenta.com/product/sosiski-venskie-zs-rossiya-650g-603877/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 749852,
+    "name": "Сосиски IБЕЛАРУСКАЕ Филейные из индейки, 380г",
+    "price_rub": 234.99,
+    "price_regular_rub": 264.99,
+    "url": "https://lenta.com/product/sosiski-filejjnye-iz-indejjki-vu-belarus-380g-749852/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 746424,
+    "name": "Сосиски ДЫМОВ Лейла из мяса кур, 290г",
+    "price_rub": 169.99,
+    "price_regular_rub": 194.99,
+    "url": "https://lenta.com/product/sosiski-lejjla-iz-myasa-kur-vu-rossiya-290g-746424/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 56372,
+    "name": "Сосиски КЛИНСКИЙ Молочные ГОСТ, весовые",
+    "price_rub": 585.74,
+    "price_regular_rub": 781.6,
+    "url": "https://lenta.com/product/sosiski-molochnye-gost-ves-rossiya-056372/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 718174,
+    "name": "Сосиски РУБЛЁВСКИЙ Докторские, категория В, 430г",
+    "price_rub": 209.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/sosiski-doktorskie-katv-mga-rossiya-430g-718174/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 372247,
+    "name": "Шпикачки МД БОРОДИНА Домашние, 480г",
+    "price_rub": 299.99,
+    "price_regular_rub": 431.59,
+    "url": "https://lenta.com/product/shpikachki-domashnie-no-vu-rossiya-480g-372247/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 715349,
+    "name": "Сосиски ЧЕРКИЗОВО ПРЕМИУМ Бременские с сыром, 336г",
+    "price_rub": 159.99,
+    "price_regular_rub": 242.19,
+    "url": "https://lenta.com/product/sosiski-bremenskie-s-syrom-lotok-rossiya-336g-715349/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 612262,
+    "name": "Сосиски РУБЛЁВСКИЙ Молочные, категория Б, 430г",
+    "price_rub": 259.99,
+    "price_regular_rub": 489.49,
+    "url": "https://lenta.com/product/sosiski-molochnye-katb-rossiya-430g-612262/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 645616,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Сливочные стандарт, 400г",
+    "price_rub": 129.99,
+    "price_regular_rub": 227.39,
+    "url": "https://lenta.com/product/sosiski-slivochnye-standart-rossiya-400g-645616/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 530062,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ с сыром, 450г",
+    "price_rub": 259.99,
+    "price_regular_rub": 410.59,
+    "url": "https://lenta.com/product/sosiski-s-syrom-mgs-rossiya-450g-530062/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 521872,
+    "name": "Сосиски ОКРАИНА Проверенный рецепт, 270г",
+    "price_rub": 319.99,
+    "price_regular_rub": 336.89,
+    "url": "https://lenta.com/product/sosiski-proverennyjj-recept-co-vu-rossiya-270g-521872/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 729501,
+    "name": "Шпикачки МЯСНИЦКИЙ РЯД Москворецкие ГОСТ, 450г",
+    "price_rub": 239.99,
+    "price_regular_rub": 357.89,
+    "url": "https://lenta.com/product/shpikachki-moskvoreckie-gost-mgs-rossiya-450g-729501/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 721362,
+    "name": "Сосиски ОСТАНКИНО Рубленые, 360г",
+    "price_rub": 209.99,
+    "price_regular_rub": 463.15,
+    "url": "https://lenta.com/product/sosiski-rublenye-co-mgs-rossiya-360g-721362/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 730147,
+    "name": "Сосиски от Бульбаша, высший сорт, весовые",
+    "price_rub": 359.99,
+    "price_regular_rub": 442.19,
+    "url": "https://lenta.com/product/sosiski-ot-bulbasha-vs-ves-belarus-730147/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 686748,
+    "name": "Сардельки РУБЛЁВСКИЙ Рублевские говяжьи Люкс, 400г",
+    "price_rub": 349.99,
+    "price_regular_rub": 532.69,
+    "url": "https://lenta.com/product/sardelki-rublevskie-govyazhi-lyuks-rossiya-400g-686748/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 645614,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Сливочные стандарт, весовые",
+    "price_rub": 440.99,
+    "price_regular_rub": 751.65,
+    "url": "https://lenta.com/product/sosiski-slivochnye-standart-ves-rossiya-645614/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 579914,
+    "name": "Сосиски ДЫМОВ Сливочные, 464г",
+    "price_rub": 269.99,
+    "price_regular_rub": 357.89,
+    "url": "https://lenta.com/product/sosiski-slivochnye-io-zashchsreda-rossiya-464g-579914/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 750108,
+    "name": "Шпикачки СТАРОДВОРЬЕ Стародворские, весовые",
+    "price_rub": 291.99,
+    "price_regular_rub": 437.89,
+    "url": "https://lenta.com/product/shpikachki-starodvorskie-gaz-ves-rossiya-750108/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 513640,
+    "name": "Сосиски МИРАТОРГ Молочные, 400г",
+    "price_rub": 174.99,
+    "price_regular_rub": 263.19,
+    "url": "https://lenta.com/product/sosiski-molochnye-co-rossiya-400g-513640/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 294024,
+    "name": "Сардельки ДЫМ ДЫМЫЧ с говядиной, весовые",
+    "price_rub": 419.99,
+    "price_regular_rub": 644.27,
+    "url": "https://lenta.com/product/sardelki-s-govyadinojj-ves-rossiya-294024/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 580933,
+    "name": "Сосиски ЛЕНТА Выбор Экспертов Венские, весовые",
+    "price_rub": 240,
+    "price_regular_rub": 296.88,
+    "url": "https://lenta.com/product/sosiski-vybor-ekspertov-venskie-bo-ves-rossiya-580933/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 729068,
+    "name": "Сосиски БЛИЖНИЕ ГОРКИ Сочные, 450г",
+    "price_rub": 199.99,
+    "price_regular_rub": 331.59,
+    "url": "https://lenta.com/product/sosiski-sochnye-co-rossiya-450g-729068/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 577018,
+    "name": "Сардельки РУБЛЁВСКИЙ Докторские, категория Б, 400г",
+    "price_rub": 329.99,
+    "price_regular_rub": 484.29,
+    "url": "https://lenta.com/product/sardelki-doktorskie-kat-b-mga-rossiya-400g-577018/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 731638,
+    "name": "Сосиски МК ВЕЛИКОЛУКСКИЙ Детям с кроликом, 330г",
+    "price_rub": 139.99,
+    "price_regular_rub": 242.1,
+    "url": "https://lenta.com/product/sosiski-detyam-s-krolikom-rossiya-330g-731638/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 551729,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Владимирские с молоком, 480г",
+    "price_rub": 169.99,
+    "price_regular_rub": 268.49,
+    "url": "https://lenta.com/product/sosiski-vladimirskie-s-molokom-mga-rossiya-480g-551729/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 697986,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Баварские, 350г",
+    "price_rub": 129.99,
+    "price_regular_rub": 221.09,
+    "url": "https://lenta.com/product/sosiski-bavarskie-rossiya-350g-697986/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 727712,
+    "name": "Сардельки ОКРАИНА Говяжьи, весовые",
+    "price_rub": 455,
+    "price_regular_rub": 578.95,
+    "url": "https://lenta.com/product/sardelki-govyazhi-no-ves-rossiya-727712/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 480427,
+    "name": "Сардельки ВЛАДИМИРСКИЙ СТАНДАРТ Миньоны с сыром, 410г",
+    "price_rub": 149.99,
+    "price_regular_rub": 268.49,
+    "url": "https://lenta.com/product/sardelki-minony-s-syrom-rossiya-410g-480427/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 702450,
+    "name": "Сосиски ПАПА МОЖЕТ Сливочные, 410г",
+    "price_rub": 179.99,
+    "price_regular_rub": 284.2,
+    "url": "https://lenta.com/product/sosiski-slivochnye-po-mgs-rossiya-410g-702450/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 535954,
+    "name": "Сосиски ЧЕРКИЗОВО Сливочные ГОСТ, 450г",
+    "price_rub": 259.99,
+    "price_regular_rub": 396.89,
+    "url": "https://lenta.com/product/sosiski-slivochnye-gost-rossiya-450g-535954/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 186543,
+    "name": "Сосиски ЧЕРКИЗОВО Венские, весовые",
+    "price_rub": 467.99,
+    "price_regular_rub": 808.43,
+    "url": "https://lenta.com/product/sosiski-venskie-zashch-atm-ves-rossiya-186543/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 582235,
+    "name": "Сосиски МК ВЕЛИКОЛУКСКИЙ Сливочные ГОСТ, 650г",
+    "price_rub": 289.99,
+    "price_regular_rub": 399.99,
+    "url": "https://lenta.com/product/sosiski-slivochnye-gost-co-rossiya-650g-582235/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 539552,
+    "name": "Сосиски ИДЕЛЬ Восточные с говядиной, Халяль, 500г",
+    "price_rub": 159.99,
+    "price_regular_rub": 289.49,
+    "url": "https://lenta.com/product/sosiski-vostochnye-s-govyadinojj-vu-halyal-rossiya-500g-539552/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 747337,
+    "name": "Сосиски ОКРАИНА Докторские, 300г",
+    "price_rub": 279.99,
+    "price_regular_rub": 363.19,
+    "url": "https://lenta.com/product/sosiski-doktorskie-bo-za-rossiya-300g-747337/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 356083,
+    "name": "Сосиски ДЫМОВ Баварские, 600г",
+    "price_rub": 329.99,
+    "price_regular_rub": 463.19,
+    "url": "https://lenta.com/product/sosiski-bavarskie-rossiya-600g-356083/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 739425,
+    "name": "Сардельки ЛЕНТА Выбор экспертов Свиные, весовые",
+    "price_rub": 495.99,
+    "price_regular_rub": 585.27,
+    "url": "https://lenta.com/product/sardelki-vybor-ekspertov-svinye-ves-rossiya-739425/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 381233,
+    "name": "Сосиски ОКРАИНА Молочные, 420г",
+    "price_rub": 359.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/sosiski-molochnye-co-zashchatm-rossiya-420g-381233/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 894261,
+    "name": "Сосиски КЛИНСКИЙ Сливочные, 410г",
+    "price_rub": 199.99,
+    "price_regular_rub": 421.09,
+    "url": "https://lenta.com/product/sosiski-slivochnye-mgs-rossiya-410g-894261/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 264096,
+    "name": "Сосиски ВЯЗАНКА Молочные, весовые",
+    "price_rub": 503.99,
+    "price_regular_rub": 1031.65,
+    "url": "https://lenta.com/product/sosiski-molochnye-ves-rossiya-264096/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 489313,
+    "name": "Сардельки БЛИЖНИЕ ГОРКИ Свиные, 580г",
+    "price_rub": 339.99,
+    "price_regular_rub": 594.79,
+    "url": "https://lenta.com/product/sardelki-svinye-no-gaz-rossiya-580g-489313/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 864552,
+    "name": "Сосиски ПАПА МОЖЕТ Молочные Премиум, весовые",
+    "price_rub": 521.99,
+    "price_regular_rub": 814.79,
+    "url": "https://lenta.com/product/sosiski-molochnye-premium-po-mgs-ves-rossiya-864552/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 628899,
+    "name": "Сардельки РЕМИТ Свиные, 460г",
+    "price_rub": 319.99,
+    "price_regular_rub": 605.29,
+    "url": "https://lenta.com/product/sardelki-svinye-no-gms-rossiya-460g-628899/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 638668,
+    "name": "Сосиски ВЕЛКОМ Молочные, 450г",
+    "price_rub": 269.99,
+    "price_regular_rub": 331.59,
+    "url": "https://lenta.com/product/sosiski-molochnye-gzs-rossiya-450g-638668/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 716230,
+    "name": "Сардельки ПРАВИЛЬНОЕ РЕШЕНИЕ с говядиной, 360г",
+    "price_rub": 109.99,
+    "price_regular_rub": 168.49,
+    "url": "https://lenta.com/product/sardelki-s-govyadinojj-mga-rossiya-360g-716230/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 656520,
+    "name": "Сосиски ПАПА МОЖЕТ Сливочные, весовые",
+    "price_rub": 425.99,
+    "price_regular_rub": 789.47,
+    "url": "https://lenta.com/product/sosiski-slivochnye-po-mgs-ves-rossiya-656520/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 700045,
+    "name": "Сосиски МД БОРОДИНА Куриные, 440г",
+    "price_rub": 239.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/sosiski-kurinye-pa-gaz-rossiya-440g-700045/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 626741,
+    "name": "Сосиски РУБЛЁВСКИЙ Венские, 330г",
+    "price_rub": 249.99,
+    "price_regular_rub": 423.69,
+    "url": "https://lenta.com/product/sosiski-venskie-rossiya-330g-626741/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 507461,
+    "name": "Сосиски РЕМИТ Докторские, 480г",
+    "price_rub": 299.99,
+    "price_regular_rub": 447.39,
+    "url": "https://lenta.com/product/sosiski-doktorskie-pgn-vu-rossiya-480g-507461/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 728772,
+    "name": "Сосиски ЛАТИФА Мусульманские Халяль, 350г",
+    "price_rub": 129.99,
+    "price_regular_rub": 199.99,
+    "url": "https://lenta.com/product/sosiski-musulmanskie-halyal-rossiya-350g-728772/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 712380,
+    "name": "Сосиски ИДЕЛЬ с говядиной Халяль, 380г",
+    "price_rub": 119.99,
+    "price_regular_rub": 157.89,
+    "url": "https://lenta.com/product/sosiski-s-govyadinojj-halyal-vu-rossiya-380g-712380/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 555095,
+    "name": "Сосиски МИРАТОРГ Сочные, 350г",
+    "price_rub": 199.99,
+    "price_regular_rub": 263.19,
+    "url": "https://lenta.com/product/sosiski-sochnye-rossiya-350g-555095/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 324942,
+    "name": "Сосиски ВЛАДПРОДУКТ Молочные Оригинальные, весовые",
+    "price_rub": 532.49,
+    "price_regular_rub": 915.89,
+    "url": "https://lenta.com/product/sosiski-molochnye-originalnye-cf-gaz-ves-rossiya-324942/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 324947,
+    "name": "Сосиски ВЛАДИМИРСКИЙ СТАНДАРТ Молочные ГОСТ, 480г",
+    "price_rub": 249.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/sosiski-molochnye-gost-cf-mgs-rossiya-480g-324947/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 881895,
+    "name": "Сосиски ВЯЗАНКА Сливушки по-Венски, 300г",
+    "price_rub": 179.99,
+    "price_regular_rub": 294.73,
+    "url": "https://lenta.com/product/sosiski-slivushki-po-venski-rossiya-300g-881895/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 433203,
+    "name": "Сосиски МД БОРОДИНА Премиум с натуральными сливками, 480г",
+    "price_rub": 259.99,
+    "price_regular_rub": 357.89,
+    "url": "https://lenta.com/product/sosiski-premium-s-naturalnymi-slivkami-pa-vu-rossiya-480g-433203/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 703069,
+    "name": "Сардельки РУБЛЁВСКИЙ Рублевские свиные Люкс, 400г",
+    "price_rub": 299.99,
+    "price_regular_rub": 508.49,
+    "url": "https://lenta.com/product/sardelki-rublevskie-svinye-lyuks-rossiya-400g-703069/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 584877,
+    "name": "Сардельки ДЫМОВ Телячьи, 920г",
+    "price_rub": 469.99,
+    "price_regular_rub": 821.05,
+    "url": "https://lenta.com/product/sardelki-telyachi-zatm-rossiya-920g-584877/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 289946,
+    "name": "Сосиски МД БОРОДИНА Сливочные, 480г",
+    "price_rub": 299.99,
+    "price_regular_rub": 505.29,
+    "url": "https://lenta.com/product/sosiski-slivochnye-vu-rossiya-480g-289946/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 726471,
+    "name": "Шпикачки РЕМИТ, 460г",
+    "price_rub": 379.99,
+    "price_regular_rub": 521.09,
+    "url": "https://lenta.com/product/shpikachki-no-mgs-rossiya-460g-726471/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 518913,
+    "name": "Сосиски из индейки МД БОРОДИНА Нежные, 240г",
+    "price_rub": 219.99,
+    "price_regular_rub": 336.89,
+    "url": "https://lenta.com/product/sosiski-nezhnye-iz-indejjki-ohl-rossiya-240g-518913/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 770832,
+    "name": "Сосиски РУБЛЁВСКИЙ Сливочные, 430г",
+    "price_rub": 259.99,
+    "price_regular_rub": 389.47,
+    "url": "https://lenta.com/product/sosiski-slivochnye-rossiya-430g-770832/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 894262,
+    "name": "Сосиски КЛИНСКИЙ Клинские, 410г",
+    "price_rub": 239.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/sosiski-klinskie-rossiya-410g-894262/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 584914,
+    "name": "Сардельки ДЫМОВ Свиные, категория Б, 920г",
+    "price_rub": 499.99,
+    "price_regular_rub": 691.59,
+    "url": "https://lenta.com/product/sardelki-svinye-katb-var-zashchsr-rossiya-920g-584914/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 371185,
+    "name": "Сардельки АТЯШЕВО Телячьи, категория Б, 500г",
+    "price_rub": 159.99,
+    "price_regular_rub": 215.79,
+    "url": "https://lenta.com/product/sardelki-telyachi-no-katb-mga-rossiya-500g-371185/",
+    "store_id": 124,
+    "category_id": 777
+  },
+  {
+    "id": 903896,
+    "name": "Сосиски NATURA Классические, высший сорт, 320г",
+    "price_rub": 229.99,
+    "price_regular_rub": 278.99,
+    "url": "https://lenta.com/product/sosiski-klassicheskie-vs-vu-belarus-320g-903896/",
+    "store_id": 124,
+    "category_id": 777
+  }
+]

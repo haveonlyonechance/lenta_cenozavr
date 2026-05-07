@@ -1,0 +1,1262 @@
+[
+  {
+    "id": 567762,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Сервелат с брусникой, весовая",
+    "price_rub": 777.5,
+    "price_regular_rub": 818.45,
+    "url": "https://lenta.com/product/kolbasa-servelat-s-brusnikojj-vk-vu-ves-rossiya-567762/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 381301,
+    "name": "Колбаса вареная ЛЕНТА Докторская ГОСТ, 500г",
+    "price_rub": 179.99,
+    "price_regular_rub": 210.59,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-pa-var-rossiya-500g-381301/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 292117,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Сервелат Зернистый, весовая",
+    "price_rub": 1139.99,
+    "price_regular_rub": 1321.05,
+    "url": "https://lenta.com/product/kolbasa-servelat-zernistyjj-vk-vu-ves-rossiya-292117/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 455714,
+    "name": "Колбаса вареная ЛЕНТА Филейная, весовая",
+    "price_rub": 454.99,
+    "price_regular_rub": 547.42,
+    "url": "https://lenta.com/product/kolbasa-filejjnaya-var-pa-ves-rossiya-455714/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 567752,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Сервелат с грецким орехом, весовая",
+    "price_rub": 777.5,
+    "price_regular_rub": 818.45,
+    "url": "https://lenta.com/product/kolbasa-servelat-s-greckim-orehom-vk-vu-ves-rossiya-567752/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 567760,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Мраморная, весовая",
+    "price_rub": 500,
+    "price_regular_rub": 721.05,
+    "url": "https://lenta.com/product/kolbasa-mramornaya-vk-ves-rossiya-567760/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 730696,
+    "name": "Колбаса вареная БАХРУШИНЪ Докторская, весовая",
+    "price_rub": 330,
+    "price_regular_rub": 463.16,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-bo-vu-ves-rossiya-730696/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 850366,
+    "name": "Колбаса вареная МАЛАДЗЕЧНА Мортаделла Болония, высший сорт, весовая",
+    "price_rub": 719.99,
+    "price_regular_rub": 884.23,
+    "url": "https://lenta.com/product/kolbasa-mortadella-boloniya-varenaya-vs-ves-belarus-850366/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 903185,
+    "name": "Колбаса вареная БЕЛАРУСКIЯ РЭЦЭПТЫ Докторская ГОСТ, весовая",
+    "price_rub": 519.99,
+    "price_regular_rub": 547.43,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-gost-pa-ves-rossiya-903185/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 529698,
+    "name": "Колбаса вареная МЯСНАЯ ИСТОРИЯ Элитная, категория Б, весовая",
+    "price_rub": 430.5,
+    "price_regular_rub": 453.2,
+    "url": "https://lenta.com/product/kolbasa-elitnaya-fibrouz-za-ves-rossiya-529698/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 603767,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, 400г",
+    "price_rub": 229.99,
+    "price_regular_rub": 389.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-v-belkozine-vu-rossiya-400g-603767/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 738496,
+    "name": "Колбаса вареная ВЛМК Фирменная, категория А, весовая",
+    "price_rub": 370,
+    "price_regular_rub": 597.92,
+    "url": "https://lenta.com/product/kolbasa-firmennaya-var-kata-ves-rossiya-738496/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 529516,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Балыковая, весовая",
+    "price_rub": 462.5,
+    "price_regular_rub": 710.55,
+    "url": "https://lenta.com/product/kolbasa-balykovaya-vk-vu-ves-rossiya-529516/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 294521,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Сервелат Брауншвейгский, весовая",
+    "price_rub": 1099.99,
+    "price_regular_rub": 1157.89,
+    "url": "https://lenta.com/product/kolbasa-servelat-braunshvejjgskijj-vk-vu-ves-rossiya-294521/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 682793,
+    "name": "Колбаса вареная ВЯЗАНКА Молокуша, весовая",
+    "price_rub": 356.99,
+    "price_regular_rub": 375.83,
+    "url": "https://lenta.com/product/kolbasa-molokusha-var-ves-rossiya-682793/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 590877,
+    "name": "Колбаса вареная ИДЕЛЬ Султанская, 1кг",
+    "price_rub": 339.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/kolbasa-sultanskaya-var-halyal-rossiya-1000g-590877/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 590918,
+    "name": "Колбаса вареная ИДЕЛЬ Оригинальная с говядиной, 1кг",
+    "price_rub": 274.99,
+    "price_regular_rub": 405.29,
+    "url": "https://lenta.com/product/kolbasa-originalnaya-s-govyadinojj-var-rossiya-1000g-590918/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 750149,
+    "name": "Колбаса вареная МК ГРОДНЕНСКИЙ с телятиной, 400г",
+    "price_rub": 299.99,
+    "price_regular_rub": 315.78,
+    "url": "https://lenta.com/product/kolbasa-s-telyatinojj-var-belarus-400g-750149/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 380361,
+    "name": "Колбаса варено-копченая МЯСНИЦКИЙ РЯД Сервелат Московский, весовая",
+    "price_rub": 157.5,
+    "price_regular_rub": 284.22,
+    "url": "https://lenta.com/product/kolbasa-servelat-moskovskijj-vk-vu-ves-rossiya-380361/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 296037,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Докторская, весовая",
+    "price_rub": 329.99,
+    "price_regular_rub": 505.31,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-bo-vu-ves-rossiya-296037/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 727869,
+    "name": "Колбаса вареная ВЯЗАНКА Филейская Вязанка, 400г",
+    "price_rub": 259.99,
+    "price_regular_rub": 273.68,
+    "url": "https://lenta.com/product/kolbasa-filejjskaya-vyazanka-var-rossiya-400g-727869/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 681463,
+    "name": "Колбаса вареная КЛИНСКИЙ Молочная, нарезка, 190г",
+    "price_rub": 124.99,
+    "price_regular_rub": 189.49,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-varenaya-nar-rossiya-190g-681463/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 745861,
+    "name": "Колбаса вареная ИНДИЛАЙТ Грантаделла с белым перцем, нарезка, 120г",
+    "price_rub": 90.99,
+    "price_regular_rub": 178.99,
+    "url": "https://lenta.com/product/kolbasa-grantadella-s-belym-percem-nar-rossiya-120g-745861/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 692396,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Домашняя, 400г",
+    "price_rub": 189.99,
+    "price_regular_rub": 284.29,
+    "url": "https://lenta.com/product/kolbasa-domashnyaya-var-bo-vu-rossiya-400g-692396/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 748195,
+    "name": "Колбаса вареная ЛЕНТА Выбор Экспертов/ЧЕРКИЗОВО ПРЕМИУМ Молочная, 400г",
+    "price_rub": 159.99,
+    "price_regular_rub": 231.59,
+    "url": "https://lenta.com/product/kolbasa-vybor-ekspertcherkizovo-premium-molochnaya-varobvyaz-rossiya-400g-748195/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 529560,
+    "name": "Колбаса вареная БАХРУШИНЪ Телячья, категория А, весовая",
+    "price_rub": 400,
+    "price_regular_rub": 631.6,
+    "url": "https://lenta.com/product/kolbasa-telyachya-12-var-vu-ves-rossiya-529560/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 664836,
+    "name": "Колбаса вареная ДЫМОВ Докторская ГОСТ, весовая",
+    "price_rub": 248,
+    "price_regular_rub": 315.8,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-v-sinyuge-vu-ves-rossiya-664836/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 709494,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Классическая, 300г",
+    "price_rub": 89.99,
+    "price_regular_rub": 210.59,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-var-rossiya-300g-709494/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 744109,
+    "name": "Колбаса варено-копченая МЯСНАЯ ИСТОРИЯ Сервелат, нарезка, 200г",
+    "price_rub": 194.99,
+    "price_regular_rub": 347.36,
+    "url": "https://lenta.com/product/kolbasa-servelat-vk-nar-rossiya-200g-744109/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 630780,
+    "name": "Колбаса вареная КЛИНСКИЙ Докторская, 400г",
+    "price_rub": 249.99,
+    "price_regular_rub": 389.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-pa-rossiya-400g-630780/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 437928,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Докторская ГОСТ в обвязке, 500г",
+    "price_rub": 179.99,
+    "price_regular_rub": 318.99,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-gost-pa-v-obvyazke-rossiya-500g-437928/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 749856,
+    "name": "Колбаса вареная IБЕЛАРУСКАЕ Минская, 400г",
+    "price_rub": 189.99,
+    "price_regular_rub": 214.99,
+    "url": "https://lenta.com/product/kolbasa-minskaya-var-pa-belarus-400g-749856/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 896845,
+    "name": "Колбаса вареная ЛЕНТА LIFE Оригинальная куриная, 300г",
+    "price_rub": 219.99,
+    "price_regular_rub": 347.39,
+    "url": "https://lenta.com/product/kolbasa-kurinaya-originalnaya-var-rossiya-300g-896845/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 850804,
+    "name": "Колбаса вареная МАЛАДЗЕЧНА Мортаделла Люкс, высший сорт, 490г",
+    "price_rub": 259.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/kolbasa-mortadella-lyuks-varenaya-vs-belarus-490g-850804/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 514210,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Рязанская, весовая",
+    "price_rub": 547.5,
+    "price_regular_rub": 931.58,
+    "url": "https://lenta.com/product/kolbasa-ryazanskaya-vk-gaz-ves-rossiya-514210/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 731267,
+    "name": "Колбаса вареная ВЕЛКОМ Докторская, 400г",
+    "price_rub": 229.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-vu-kusok-rossiya-400g-731267/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 716031,
+    "name": "Колбаса вареная РЕМИТ Молочная, 500г",
+    "price_rub": 404.99,
+    "price_regular_rub": 663.19,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-bo-vu-srez-rossiya-500g-716031/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 768598,
+    "name": "Колбаса вареная ОКРАИНА Докторская, 400г",
+    "price_rub": 319.99,
+    "price_regular_rub": 368.39,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-pgn-rossiya-400g-768598/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 260969,
+    "name": "Колбаса вареная МД БОРОДИНА Докторская, весовая",
+    "price_rub": 300,
+    "price_regular_rub": 578.95,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-bo-var-vu-ves-rossiya-260969/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 714529,
+    "name": "Колбаса варено-копченая ЧЕРКИЗОВО ПРЕМИУМ Имперская, нарезка, 100г",
+    "price_rub": 159.99,
+    "price_regular_rub": 197.89,
+    "url": "https://lenta.com/product/kolbasa-imperskaya-vk-narezka-rossiya-100g-714529/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 495445,
+    "name": "Колбаса вареная БАХРУШИНЪ Докторская, весовая",
+    "price_rub": 380,
+    "price_regular_rub": 526.35,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-12-var-vu-ves-rossiya-495445/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 577834,
+    "name": "Колбаса варено-копченая МК ВЕЛИКОЛУКСКИЙ Сервелат Зернистый, нарезка, 150г",
+    "price_rub": 75.99,
+    "price_regular_rub": 137.89,
+    "url": "https://lenta.com/product/kolbasa-servelat-zernistyjj-vk-nar-rossiya-150g-577834/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 584303,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, категория А, весовая",
+    "price_rub": 639.99,
+    "price_regular_rub": 972.63,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-kat-a-sinyuga-vu-ves-rossiya-584303/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 734517,
+    "name": "Колбаса вареная ВЕЛКОМ Молочная, 400г",
+    "price_rub": 239.99,
+    "price_regular_rub": 269.99,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-var-vu-kusok-rossiya-400g-734517/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 563872,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Докторская ГОСТ, 450г",
+    "price_rub": 289.99,
+    "price_regular_rub": 484.29,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-var-bo-vu-rossiya-450g-563872/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 626731,
+    "name": "Колбаса варено-копченая КФ ЕГОРЬЕВСКАЯ Сервелат Мускатный, нарезка, 100г",
+    "price_rub": 124.99,
+    "price_regular_rub": 152.59,
+    "url": "https://lenta.com/product/kolbasa-servelat-muskatnyjj-vk-nar-rossiya-100g-626731/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 580923,
+    "name": "Колбаса ЛЕНТА Выбор Экспертов Любительская ГОСТ, весовая",
+    "price_rub": 290,
+    "price_regular_rub": 332.64,
+    "url": "https://lenta.com/product/kolbasa-vybor-ekspertov-lyubitelskaya-gost-no-ves-rossiya-580923/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 717336,
+    "name": "Колбаса вареная МЯСНАЯ ГУБЕРНИЯ Губернская, весовая",
+    "price_rub": 145,
+    "price_regular_rub": 223.2,
+    "url": "https://lenta.com/product/kolbasa-gubernskaya-var-ves-rossiya-717336/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 746350,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Сливочная, 400г",
+    "price_rub": 189.99,
+    "price_regular_rub": 214.99,
+    "url": "https://lenta.com/product/kolbasa-slivochnaya-var-po-rossiya-400g-746350/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 851846,
+    "name": "Колбаса вареная КФ ЕГОРЬЕВСКАЯ Мортаделла, нарезка, 100г",
+    "price_rub": 134.99,
+    "price_regular_rub": 199.99,
+    "url": "https://lenta.com/product/kolbasa-mortadela-var-nar-rossiya-100g-851846/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 718993,
+    "name": "Колбаса вареная ИНДИЛАЙТ из филе индейки, 400г",
+    "price_rub": 209.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/kolbasa-indejjka-iz-file-var-rossiya-400g-718993/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 363702,
+    "name": "Колбаса вареная РЕМИТ Докторская ГОСТ, 500г",
+    "price_rub": 309.99,
+    "price_regular_rub": 473.69,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-bo-rossiya-500g-363702/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 583566,
+    "name": "Колбаса варено-копченая БЛИЖНИЕ ГОРКИ Сервелат ГОСТ, весовая",
+    "price_rub": 380,
+    "price_regular_rub": 606.32,
+    "url": "https://lenta.com/product/kolbasa-servelat-gost-vk-press-vu-ves-rossiya-583566/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 377473,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Мясная, весовая",
+    "price_rub": 237.99,
+    "price_regular_rub": 427.36,
+    "url": "https://lenta.com/product/kolbasa-myasnaya-po-ves-rossiya-377473/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 714494,
+    "name": "Колбаса варено-копченая БЛИЖНИЕ ГОРКИ Балыковая, нарезка, 100г",
+    "price_rub": 104.99,
+    "price_regular_rub": 189.49,
+    "url": "https://lenta.com/product/kolbasa-balykovaya-vk-nar-vu-rossiya-100g-714494/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 260335,
+    "name": "Колбаса вареная МД БОРОДИНА Докторская, 500г",
+    "price_rub": 299.99,
+    "price_regular_rub": 399.99,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-bo-vu-rossiya-500g-260335/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 702947,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Молочная, 400г",
+    "price_rub": 249.99,
+    "price_regular_rub": 538.79,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-var-vu-rossiya-400g-702947/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 744110,
+    "name": "Колбаса полукопченая МЯСНАЯ ИСТОРИЯ Балыковая, нарезка, 200г",
+    "price_rub": 194.99,
+    "price_regular_rub": 368.42,
+    "url": "https://lenta.com/product/kolbasa-balykovaya-pk-nar-rossiya-200g-744110/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 580932,
+    "name": "Колбаса ЛЕНТА Выбор Экспертов Телячья ГОСТ, весовая",
+    "price_rub": 294,
+    "price_regular_rub": 336.88,
+    "url": "https://lenta.com/product/kolbasa-vybor-ekspertov-telyachya-gost-no-ves-rossiya-580932/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 882192,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Мясная со шпиком, 400г",
+    "price_rub": 139.99,
+    "price_regular_rub": 242.1,
+    "url": "https://lenta.com/product/kolbasa-myasnaya-so-shpikom-var-po-rossiya-400g-882192/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 864359,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, 400г",
+    "price_rub": 219.99,
+    "price_regular_rub": 244.99,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-pa-rossiya-400g-864359/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 562649,
+    "name": "Колбаса вареная РУБЛЕВСКИЕ КОЛБАСЫ Русская, 400г",
+    "price_rub": 329.99,
+    "price_regular_rub": 431.59,
+    "url": "https://lenta.com/product/kolbasa-russkaya-v-fibrouze-rossiya-400g-562649/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 577665,
+    "name": "Колбаса варено-копченая МД БОРОДИНА Московская, весовая",
+    "price_rub": 702,
+    "price_regular_rub": 1025.26,
+    "url": "https://lenta.com/product/kolbasa-moskovskaya-vk-fibr-vu-ves-rossiya-577665/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 130725,
+    "name": "Колбаса вареная КЛИНСКИЙ Докторская, категория А, весовая",
+    "price_rub": 524.99,
+    "price_regular_rub": 710.54,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-varenaya-vs-pam-ves-rossiya-130725/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 495468,
+    "name": "Колбаса вареная БАХРУШИНЪ Любительская, весовая",
+    "price_rub": 395,
+    "price_regular_rub": 536.85,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-12-var-vu-ves-rossiya-495468/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 693182,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Любительская, весовая",
+    "price_rub": 344,
+    "price_regular_rub": 450.56,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-varenaya-vu-ves-rossiya-693182/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 900625,
+    "name": "Колбаса варено-копченая ЧЕРКИЗОВО ПРЕМИУМ Сервелат Финский с морошкой, нарезка, 150г",
+    "price_rub": 144.99,
+    "price_regular_rub": 231.57,
+    "url": "https://lenta.com/product/kolbasa-servelat-finskijj-s-moroshkojj-vk-nar-rossiya-150g-900625/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 725160,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Любительская ГОСТ, весовая",
+    "price_rub": 399.99,
+    "price_regular_rub": 536.89,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-gost-var-vu-ves-rossiya-725160/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 560049,
+    "name": "Колбаса вареная ОКРАИНА Докторская, весовая",
+    "price_rub": 527.99,
+    "price_regular_rub": 745.31,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-v-sinyuge-var-vu-ves-rossiya-560049/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 680585,
+    "name": "Колбаса вареная ВЯЗАНКА Молокуша, 400г",
+    "price_rub": 159.99,
+    "price_regular_rub": 252.69,
+    "url": "https://lenta.com/product/kolbasa-molokusha-var-rossiya-400g-680585/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 726758,
+    "name": "Колбаса вареная CORTADOR Мортаделла эль Тартюфо, нарезка, 170г",
+    "price_rub": 259.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/kolbasa-mortadella-eltartyufo-nar-rossiya-170g-726758/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 708426,
+    "name": "Колбаса вареная ИДЕЛЬ Султанская, 400г",
+    "price_rub": 169.99,
+    "price_regular_rub": 194.79,
+    "url": "https://lenta.com/product/kolbasa-sultanskaya-var-rossiya-400g-708426/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 640040,
+    "name": "Колбаса вареная ЧЕРКИЗОВО Классическая По-черкизовски, весовая",
+    "price_rub": 587.99,
+    "price_regular_rub": 821.15,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-po-cherkizovski-var-ves-rossiya-640040/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 897588,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, весовая",
+    "price_rub": 399.99,
+    "price_regular_rub": 926.31,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-pa-ves-rossiya-897588/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 748683,
+    "name": "Колбаса МК ВЕЛИКОЛУКСКИЙ Ассорти вареная Элитная+полукопченая Юбилейная, нарезка, 100г",
+    "price_rub": 82.99,
+    "price_regular_rub": 147.36,
+    "url": "https://lenta.com/product/kolbasa-assorti-elitnaya-varyubilejjnaya-pk-nar-6544-rossiya-100g-748683/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 662905,
+    "name": "Колбаса варено-копченая БЛИЖНИЕ ГОРКИ Сервелат ГОСТ, нарезка, 90г",
+    "price_rub": 114.99,
+    "price_regular_rub": 221.09,
+    "url": "https://lenta.com/product/kolbasa-servelat-gost-vk-vu-nar-rossiya-90g-662905/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 612134,
+    "name": "Колбаса варено-копченая ЛЕНТА Сервелат Зернистый, нарезка, 150г",
+    "price_rub": 119.99,
+    "price_regular_rub": 136.89,
+    "url": "https://lenta.com/product/kolbasa-servelat-zernistyjj-vk-nar-vu-rossiya-150g-612134/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 897591,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, нарезка, 190г",
+    "price_rub": 144.99,
+    "price_regular_rub": 231.59,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-nar-rossiya-190g-897591/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 691848,
+    "name": "Колбаски варено-копченые БАХРУШИНЪ Швейцарские, весовые",
+    "price_rub": 502,
+    "price_regular_rub": 610.52,
+    "url": "https://lenta.com/product/kolbaski-shvejjcarskie-vk-ves-rossiya-691848/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 737129,
+    "name": "Колбаса вареная CASADEMONT Мортадела, нарезка, 90г",
+    "price_rub": 114.99,
+    "price_regular_rub": 199.99,
+    "url": "https://lenta.com/product/kolbasa-mortadela-var-nar-rossiya-90g-737129/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 731709,
+    "name": "Колбаса вареная ВЕЛКОМ Языковая, 400г",
+    "price_rub": 259.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/kolbasa-yazykovaya-var-vu-kusok-rossiya-400g-731709/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 693222,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Докторская, категория А, весовая",
+    "price_rub": 306,
+    "price_regular_rub": 568.42,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-varenaya-kata-vu-ves-rossiya-693222/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 716494,
+    "name": "Колбаса вареная КФ ЕГОРЬЕВСКАЯ Докторская, категория А, нарезка, 200г",
+    "price_rub": 219.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-varenaya-kata-narvu-rossiya-200g-716494/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 714287,
+    "name": "Колбаса вареная ОКРАИНА Докторская ГОСТ, весовая",
+    "price_rub": 396,
+    "price_regular_rub": 524.24,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-gost-vu-ves-rossiya-714287/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 612414,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Любительская, категория А, 400г",
+    "price_rub": 299.99,
+    "price_regular_rub": 399.99,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-varenaya-kata-fibrouz-rossiya-400g-612414/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 898385,
+    "name": "Колбаса вареная ЛЕНТА LIFE Мортаделла легкая, из курицы и индейки, нарезка, 120г",
+    "price_rub": 179.99,
+    "price_regular_rub": 221.09,
+    "url": "https://lenta.com/product/kolbasa-mortadella-legkayaiz-kuricy-i-indejjki-nar-rossiya-120g-898385/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 888361,
+    "name": "Колбаса вареная BONVIDA Докторская ГОСТ, весовая",
+    "price_rub": 431.99,
+    "price_regular_rub": 505.27,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-var-ves-rossiya-888361/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 558523,
+    "name": "Колбаса вареная МД БОРОДИНА Молочная, 500г",
+    "price_rub": 349.99,
+    "price_regular_rub": 484.29,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-var-bo-vu-rossiya-500g-558523/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 532677,
+    "name": "Колбаса вареная ОКРАИНА Докторская ГОСТ, 470г",
+    "price_rub": 399.99,
+    "price_regular_rub": 489.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-varvu-rossiya-470g-532677/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 668268,
+    "name": "Колбаса вареная МД БОРОДИНА Докторская, нарезка, 190г",
+    "price_rub": 139.99,
+    "price_regular_rub": 178.99,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-fibr-gaz-nar-rossiya-190g-668268/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 560050,
+    "name": "Колбаса вареная ОКРАИНА Любительская, весовая",
+    "price_rub": 548.99,
+    "price_regular_rub": 716.87,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-no-vu-ves-rossiya-560050/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 587873,
+    "name": "Колбаса вареная РЕМИТ Докторская, весовая",
+    "price_rub": 280,
+    "price_regular_rub": 475.8,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-bo-ruchn-vu-ves-rossiya-587873/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 889100,
+    "name": "Колбаса вареная ВЯЗАНКА Сливушка нарезка, 110г",
+    "price_rub": 94.99,
+    "price_regular_rub": 147.36,
+    "url": "https://lenta.com/product/kolbasa-slivushka-var-nar-rossiya-110g-889100/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 707597,
+    "name": "Колбаса вареная PREMIUM CLUB Ветчинная из индейки, 400г",
+    "price_rub": 239.99,
+    "price_regular_rub": 315.79,
+    "url": "https://lenta.com/product/kolbasa-vetchinnaya-iz-indejjki-po-rossiya-400g-707597/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 377556,
+    "name": "Колбаса варено-копченая ЧЕРКИЗОВО ПРЕМИУМ Московская ГОСТ, весовая",
+    "price_rub": 514.24,
+    "price_regular_rub": 810.53,
+    "url": "https://lenta.com/product/kolbasa-moskovskaya-gost-vk-vu-ves-rossiya-377556/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 372216,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Молочная, категория Б, весовая",
+    "price_rub": 280,
+    "price_regular_rub": 478.95,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-katb-vu-var-ves-rossiya-372216/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 441500,
+    "name": "Колбаса вареная ОКРАИНА Докторская, категория А, весовая",
+    "price_rub": 509.99,
+    "price_regular_rub": 694.73,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-kat-a-cf-vu-ves-rossiya-441500/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 750097,
+    "name": "Колбаса вареная ВЯЗАНКА Филейская классическая, весовая",
+    "price_rub": 359.99,
+    "price_regular_rub": 463.15,
+    "url": "https://lenta.com/product/kolbasa-filejjskaya-klassicheskaya-var-pa-ves-rossiya-750097/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 694656,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Докторская ГОСТ, 400г",
+    "price_rub": 159.99,
+    "price_regular_rub": 253.69,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-gost-vu-rossiya-400g-694656/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 712792,
+    "name": "Колбаса вареная ВЛАДИМИРСКИЙ СТАНДАРТ Классическая, весовая",
+    "price_rub": 299.99,
+    "price_regular_rub": 423.17,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-var-cf-ves-rossiya-712792/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 567753,
+    "name": "Колбаса варено-копченая БАХРУШИНЪ Сервелат Коньячный, высший сорт, весовая",
+    "price_rub": 475,
+    "price_regular_rub": 736.84,
+    "url": "https://lenta.com/product/kolbasa-servelat-konyachnyjj-vk-vs-vu-ves-rossiya-567753/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 712791,
+    "name": "Колбаса вареная ВЛАДИМИРСКИЙ СТАНДАРТ Классическая, весовая",
+    "price_rub": 209.99,
+    "price_regular_rub": 363.17,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-var-pa-ves-rossiya-712791/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 725161,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Молочная ГОСТ, весовая",
+    "price_rub": 394.99,
+    "price_regular_rub": 536.89,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-gost-var-vu-ves-rossiya-725161/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 746558,
+    "name": "Колбаса вареная ВЕЛКОМ Молочная, 400г",
+    "price_rub": 249.99,
+    "price_regular_rub": 279.99,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-var-bo-vu-srez-rossiya-400g-746558/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 729672,
+    "name": "Колбаса вареная БЕЛОРУССКАЯ ТРАДИЦИЯ из окорока, высший сорт, 400г",
+    "price_rub": 204.99,
+    "price_regular_rub": 305.29,
+    "url": "https://lenta.com/product/kolbasa-iz-okoroka-var-vs-belarus-400g-729672/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 577835,
+    "name": "Колбаса варено-копченая МК ВЕЛИКОЛУКСКИЙ Сервелат Финский, нарезка, 150г",
+    "price_rub": 82.99,
+    "price_regular_rub": 133.69,
+    "url": "https://lenta.com/product/kolbasa-servelat-finskijj-vk-nar-rossiya-150g-577835/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 716002,
+    "name": "Колбаса вареная РЕМИТ Докторская, 320г",
+    "price_rub": 349.99,
+    "price_regular_rub": 421.09,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-no-vu-rossiya-320g-716002/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 590669,
+    "name": "Колбаса вареная МД БОРОДИНА Докторская, 400г",
+    "price_rub": 259.99,
+    "price_regular_rub": 368.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-varenaya-kusok-bo-vu-rossiya-400g-590669/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 530811,
+    "name": "Колбаса вареная МИРАТОРГ Докторская, 450г",
+    "price_rub": 299.99,
+    "price_regular_rub": 452.69,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-vu-sinyuga-rossiya-450g-530811/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 678870,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Молочная, весовая",
+    "price_rub": 349.99,
+    "price_regular_rub": 789.47,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-po-var-ves-rossiya-678870/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 438023,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Молочная ГОСТ в обвязке, 500г",
+    "price_rub": 169.99,
+    "price_regular_rub": 318.99,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-var-gost-pa-v-obvyazke-rossiya-500g-438023/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 717927,
+    "name": "Колбаса вареная СТАРОДВОРЬЕ Дугушка Молочная ГОСТ, весовая",
+    "price_rub": 449.99,
+    "price_regular_rub": 773.05,
+    "url": "https://lenta.com/product/kolbasa-dugushka-molochnaya-var-gost-ves-rossiya-717927/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 748196,
+    "name": "Колбаса вареная ЛЕНТА Выбор Экспертов Классическая по-Черкизовски, 400г",
+    "price_rub": 169.99,
+    "price_regular_rub": 294.79,
+    "url": "https://lenta.com/product/kolbasa-vybor-ekspertov-klassicheskaya-po-cherkizovski-var-rossiya-400g-748196/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 569675,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Докторская ГОСТ, нарезка, 250г",
+    "price_rub": 119.99,
+    "price_regular_rub": 157.89,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-var-nar-rossiya-250g-569675/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 745945,
+    "name": "Колбаса вареная БЛИЖНИЕ ГОРКИ Докторская, 400г",
+    "price_rub": 229.99,
+    "price_regular_rub": 389.47,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-po-vu-rossiya-400g-745945/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 584420,
+    "name": "Колбаса вареная КЛИНСКИЙ Молочная, категория Б, 400г",
+    "price_rub": 259.99,
+    "price_regular_rub": 399.99,
+    "url": "https://lenta.com/product/kolbasa-molochnaya-kat-b-pa-rossiya-400g-584420/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 655441,
+    "name": "Колбаса вареная ИДЕЛЬ Мусульманская, Халяль, весовая",
+    "price_rub": 249.99,
+    "price_regular_rub": 378.99,
+    "url": "https://lenta.com/product/kolbasa-musulmanskaya-varenaya-halyal-ves-rossiya-655441/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 717988,
+    "name": "Колбаса вареная СТАРОДВОРЬЕ Дугушка Стародворская, весовая",
+    "price_rub": 314.49,
+    "price_regular_rub": 593.21,
+    "url": "https://lenta.com/product/kolbasa-dugushka-starodvorskaya-var-ves-rossiya-717988/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 686605,
+    "name": "Колбаса вареная РУБЛЁВСКИЙ Телячья, 400г",
+    "price_rub": 329.99,
+    "price_regular_rub": 520.59,
+    "url": "https://lenta.com/product/kolbasa-telyachya-var-rossiya-400g-686605/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 564068,
+    "name": "Колбаса вареная ВЛМК Телячья, категория А, ГОСТ, весовая",
+    "price_rub": 247.5,
+    "price_regular_rub": 281.6,
+    "url": "https://lenta.com/product/kolbasa-telyachya-gost-var-sinyuga-kat-a-vu-ves-rossiya-564068/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 716737,
+    "name": "Колбаса вареная МЯСНАЯ ГУБЕРНИЯ Отборная со шпиком, весовая",
+    "price_rub": 147.5,
+    "price_regular_rub": 207.89,
+    "url": "https://lenta.com/product/kolbasa-otbornaya-so-shpikom-var-ves-rossiya-716737/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 725159,
+    "name": "Колбаса вареная МК ВЕЛИКОЛУКСКИЙ Докторская ГОСТ, весовая",
+    "price_rub": 473.99,
+    "price_regular_rub": 644.27,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-var-vu-ves-rossiya-725159/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 661724,
+    "name": "Колбаса варено-копченая ИНЕЙ Сервелат, нарезка форма сердце, 120г",
+    "price_rub": 119.99,
+    "price_regular_rub": 209.49,
+    "url": "https://lenta.com/product/kolbasa-servelat-forma-serdce-vk-vu-nar-skin-rossiya-120g-661724/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 457053,
+    "name": "Колбаса вареная ВЯЗАНКА Докторская ГОСТ, весовая",
+    "price_rub": 328.99,
+    "price_regular_rub": 589.47,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-var-ves-rossiya-457053/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 548592,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Классическая, весовая",
+    "price_rub": 227.49,
+    "price_regular_rub": 444.73,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-var-po-ves-rossiya-548592/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 373834,
+    "name": "Колбаса вареная ПАПА МОЖЕТ Филейная, весовая",
+    "price_rub": 244.99,
+    "price_regular_rub": 515.79,
+    "url": "https://lenta.com/product/kolbasa-filejjnaya-var-po-ves-rossiya-373834/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 481155,
+    "name": "Колбаса вареная ВЛАДИМИРСКИЙ СТАНДАРТ Докторская, 500г",
+    "price_rub": 229.99,
+    "price_regular_rub": 363.19,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-var-vu-rossiya-500g-481155/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 748965,
+    "name": "Колбаса вареная DELIKAISER Филейная, 300г",
+    "price_rub": 104.99,
+    "price_regular_rub": 173.68,
+    "url": "https://lenta.com/product/kolbasa-filejjnaya-var-rossiya-300g-748965/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 746559,
+    "name": "Колбаса вареная ВЕЛКОМ Любительская, 400г",
+    "price_rub": 249.99,
+    "price_regular_rub": 279.99,
+    "url": "https://lenta.com/product/kolbasa-lyubitelskaya-var-bo-vu-sre-rossiya-400g-746559/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 537675,
+    "name": "Колбаса вареная РУБЛЕВСКИЕ КОЛБАСЫ Докторская, категория А, 400г",
+    "price_rub": 299.99,
+    "price_regular_rub": 508.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-v-fibrouze-rossiya-400g-537675/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 489202,
+    "name": "Колбаса варено-копченая ДЫМОВ Сервелат Кремлевский, нарезка, 110г",
+    "price_rub": 84.99,
+    "price_regular_rub": 133.69,
+    "url": "https://lenta.com/product/kolbasa-servelat-kremlevskijj-vk-nar-rossiya-110g-489202/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 362734,
+    "name": "Колбаса вареная МЯСНИЦКИЙ РЯД Для завтрака, весовая",
+    "price_rub": 167.5,
+    "price_regular_rub": 305.3,
+    "url": "https://lenta.com/product/kolbasa-dlya-zavtraka-bo-ohl-mgs-ves-rossiya-362734/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 555092,
+    "name": "Колбаса вареная МИРАТОРГ Докторская, 470г",
+    "price_rub": 249.99,
+    "price_regular_rub": 452.69,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-pa-var-rossiya-470g-555092/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 372210,
+    "name": "Колбаса варено-копченая БЛИЖНИЕ ГОРКИ Балыковая, весовая",
+    "price_rub": 350,
+    "price_regular_rub": 615.8,
+    "url": "https://lenta.com/product/kolbasa-balykovaya-vk-vu-ves-rossiya-372210/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 625991,
+    "name": "Колбаса варено-копченая МИРАТОРГ Сервелат Коньячный, нарезка, 100г",
+    "price_rub": 94.99,
+    "price_regular_rub": 147.39,
+    "url": "https://lenta.com/product/kolbasa-servelat-konyachnyjj-nar-vk-rossiya-100g-625991/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 310553,
+    "name": "Колбаса вареная МД БОРОДИНА Докторская со срезом, 500г",
+    "price_rub": 319.99,
+    "price_regular_rub": 568.49,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-co-vu-srez-rossiya-500g-310553/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 520551,
+    "name": "Колбаса вареная РЕМИТ Докторская ГОСТ, 400г",
+    "price_rub": 354.99,
+    "price_regular_rub": 497.89,
+    "url": "https://lenta.com/product/kolbasa-doktorskaya-gost-vu-rossiya-400g-520551/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 731708,
+    "name": "Колбаса вареная ВЕЛКОМ Телячья, 400г",
+    "price_rub": 239.99,
+    "price_regular_rub": 305.29,
+    "url": "https://lenta.com/product/kolbasa-telyachya-var-vu-kusok-rossiya-400g-731708/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 661321,
+    "name": "Колбаса вареная ВЯЗАНКА Классическая, 600г",
+    "price_rub": 239.99,
+    "price_regular_rub": 426.39,
+    "url": "https://lenta.com/product/kolbasa-klassicheskaya-var-rossiya-600g-661321/",
+    "store_id": 124,
+    "category_id": 755
+  },
+  {
+    "id": 903510,
+    "name": "Колбаса вареная БЕЛАРУСКIЯ РЭЦЭПТЫ Вязаная особая, весовая",
+    "price_rub": 559.99,
+    "price_regular_rub": 589.51,
+    "url": "https://lenta.com/product/kolbasa-vyazanaya-osobaya-var-ves-rossiya-903510/",
+    "store_id": 124,
+    "category_id": 755
+  }
+]
